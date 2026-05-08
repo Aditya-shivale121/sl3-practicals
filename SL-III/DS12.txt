@@ -1,0 +1,29 @@
+> SL-III expt 12
+
+*install java and scala*
+```
+sudo apt install openjdk-11- jdk
+sudo apt install scala
+```
+
+
+*helloWorld.scala*
+```
+object helloWorld{
+  def main(args: Array[String]) = {
+    println("Hello World!")
+  }
+}
+```
+
+
+*compile the scala*
+```
+scalac helloWorld.scala
+```
+
+
+*Run the program*
+```
+scala helloWorld
+```
